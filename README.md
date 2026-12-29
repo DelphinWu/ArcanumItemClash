@@ -10,4 +10,5 @@ Time permitting,后续会不断Vibe优化~
 
 By Delphin
 
-@BLUEPOCH@Reverse:1999
+仅借助公开资源进行游戏二创
+@BLUEPOCH@Reverse:1999版权所有。
