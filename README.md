@@ -1,0 +1,11 @@
+请将解压缩后的文件放到同一个文件夹中食用~
+
+欢迎试玩~
+
+Time permitting,后续会不断Vibe优化~
+
+1987 Cosmic Overture
+
+By Delphin
+
+@BLUEPOCH@Reverse:1999
