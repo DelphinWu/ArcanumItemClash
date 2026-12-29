@@ -4,6 +4,8 @@ exe和BGM在不同的rar里！
 
 欢迎试玩~
 
+也欢迎大家入坑1999~
+
 Time permitting,后续会不断Vibe优化~
 
 1987 Cosmic Overture
